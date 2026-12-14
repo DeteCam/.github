@@ -18,7 +18,7 @@ DeteCam 조직의 모든 저장소에 적용합니다.
 
 - 스펙을 바꾸지 않고 동작을 바꾸지 않습니다. 구현하다 스펙이 틀렸으면 스펙부터 고칩니다.
 - 수용 기준은 잴 수 있게 씁니다 (예: "같은 방에서 DiffLoc 재현과 번갈아 재서 평균 방향 오차 3° 이상 작음, 카메라 자리 20곳").
-- 작업 기준(`AGENTS.md`), 프로젝트 원칙(`constitution.md`), 시스템 명세는 [docs](https://github.com/DeteCam/docs) 저장소에 있습니다.
+- 작업 기준(`AGENTS.md`), 프로젝트 원칙(`프로젝트_원칙.md`), 시스템 명세는 [docs](https://github.com/DeteCam/docs) 저장소에 있습니다.
 
 ## 2. 커밋 메시지
 
@@ -42,8 +42,8 @@ DeteCam 조직의 모든 저장소에 적용합니다.
 | `build` · `ci` | 빌드·출력 파이프라인, 자동 검사 |
 | `revert` | 되돌림 |
 
-- **범위**는 저장소의 큰 폴더 이름입니다. receiver: `sim` `hw` `firmware` `console` `specs` · app: `ui` `ar` `net` `specs` · ai: `data` `model` `train` `eval` `specs` · docs: `specs` `research` `design` `verification`
-- **제목**은 한국어로 72자 안, 마침표 없이, 바뀐 결과가 드러나게 씁니다. 예: `feat(sim): 교실 광선 추적 검증 추가`
+- **범위**는 저장소의 큰 폴더 이름입니다. receiver: `hardware` `simulation` `firmware` `console` `specs` · app: `ui` `ar` `net` `specs` · ai: `data` `model` `train` `evaluation` `specs` · docs: `specs` `research` `capstone-plan` `images` · .github: `profile`. 범위에는 영어 소문자 · 숫자 · 하이픈만 쓰므로 `capstone_plan/` 폴더는 `capstone-plan`으로 적습니다. 저장소 맨 위의 문서만 고칠 때는 범위를 빼도 됩니다.
+- **제목**은 한국어로 72자 안, 마침표 없이, 바뀐 결과가 드러나게 씁니다. 예: `feat(simulation): 교실 광선 추적 검증 추가`
 - 한 커밋에는 한 가지 일만 담습니다.
 - 호환이 깨지면 종류 뒤에 `!` 를 붙이고 꼬리말에 `BREAKING CHANGE:` 를 씁니다.
 
@@ -67,3 +67,19 @@ DeteCam 조직의 모든 저장소에 적용합니다.
 - 숫자에는 출처를 붙입니다: 시뮬레이션이면 스크립트 이름과 횟수, 실측이면 날짜와 조건. 숫자 옆에 "계산값" 또는 "실측값"을 적습니다.
 - 시뮬레이션은 AGENTS.md 5장 규칙(자리 미리 정하기, 전체 · 최악 값 함께 보고, 처음 보는 장면에서 평가)을 지킵니다. 시뮬레이션 값을 성능이나 목표 달성으로 쓰지 않습니다.
 - 커밋 · 이슈 · PR에 AI 도구 흔적(공동 작성자 줄, 생성 도구 표시)을 남기지 않습니다.
+
+## 6. 파일 · 폴더 이름 규칙
+
+이름만 보고 "무슨 파일이고 무슨 일을 하는지" 알 수 있게 짓습니다.
+
+- **폴더**는 영어 낱말을 줄이지 않고 소문자로 쓰고, 낱말 사이는 밑줄(`_`)로 잇습니다. 예: `hardware`, `simulation`, `localization_3d`, `assembly_visuals`, `images`, `research`. 명령줄에서 치기 쉽고 커밋 범위(2절)와 맞습니다.
+- **사람이 읽는 문서 · 그림 · 표**(`.md` `.png` `.jpg` `.gif` `.mp4` `.pdf` `.csv` `.docx`)는 한국어로 내용을 그대로 말합니다. 낱말 사이는 밑줄로 잇고, 띄어쓰기나 하이픈을 섞지 않습니다.
+  - 날짜는 `2026-12-01` 꼴로 씁니다. 예: `계획_2026-12-01_3차원_최선_구조.md`
+  - 번호 차례로 늘어서야 하는 것은 두 자리 번호로 시작합니다. 예: `01판_받침통`, `03_윌킨슨_2분배기.jpg`
+- **코드**(`.py` `.sh` `.js` `.css` `.json`처럼 프로그램이 읽는 파일)는 영어 소문자와 밑줄로 짓고, 그 파일이 하는 일이나 담은 것을 말합니다.
+  - 직접 돌리는 스크립트는 동사로 시작합니다. 예: `make_assembly_video.py`, `run_room_localization.py`, `score_3d_error.py`
+  - 다른 코드가 가져다 쓰는 모듈은 명사로 짓습니다. 예: `receiver_geometry.py`, `estimator_engine.py`, `printed_parts.py`
+  - `ana`, `diag`, `cfg`, `eng`, `gen`, `mk`, `q` 같은 줄임말은 쓰지 않습니다. 널리 아는 약어(`csi`, `fdtd`, `nec2`, `stl`, `cad`, `api`, `ar`)는 써도 됩니다.
+- **스펙 폴더**는 spec-kit 꼴대로 `specs/NNN-영어-이름/`(번호와 하이픈)으로 짓습니다.
+- **바꾸지 않는 이름**: `README.md`, `AGENTS.md`, `CONTRIBUTING.md`, `LICENSE`, `.gitignore`, `.gitattributes`, `.github/` 안의 파일(GitHub가 정한 이름), 스펙 폴더 안의 `spec.md` · `plan.md` · `tasks.md`(spec-kit 꼴), 부품 번호로 시작하는 STL(예: `B1_plinth_tray.stl`, 문서 전체가 부품 번호로 부름), Bambu Studio 설정 파일, 저장소 이름.
+- **이름을 바꾸면** 같은 변경에서 그 이름을 부르는 곳을 모두 고칩니다: 코드의 import, 명령 예, 문서 링크, 다른 저장소에서 거는 링크, `.gitignore`. 특정 커밋을 가리키는 링크(예: `blob/f446f4a/...`)는 그때의 이름이 맞으므로 그대로 둡니다.

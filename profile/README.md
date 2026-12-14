@@ -26,9 +26,9 @@
 | 저장소 | 담는 것 |
 |---|---|
 | [docs](https://github.com/DeteCam/docs) | 작업 기준서 `AGENTS.md`, 현재 방향, 인수인계, 원칙, 시스템 스펙, 주제 설명서, 구매 부품 목록, 조사 보고서 |
-| [receiver](https://github.com/DeteCam/receiver) | 수신기 스펙, 시뮬레이션(`sim/`: 지금 머리의 3차원 계산과 머리 덮개 계산), 출력 부품 CAD · STL · G-code와 조립 순서 · 배선표 · 조립 영상(`hw/`). 지난 v6 설계는 커밋 [`75b2f11`](https://github.com/DeteCam/receiver/tree/75b2f11)에 남아 있음 |
+| [receiver](https://github.com/DeteCam/receiver) | 수신기 스펙, 시뮬레이션(`simulation/`: 지금 머리의 3차원 계산과 머리 덮개 계산), 출력 부품 CAD · STL · G-code와 조립 순서 · 배선표 · 조립 영상(`hardware/`). 지난 v6 설계는 커밋 [`75b2f11`](https://github.com/DeteCam/receiver/tree/75b2f11)에 남아 있음 |
 | [ai](https://github.com/DeteCam/ai) | 카메라 판별, 3차원 방향 · 위치 추정과 다가가 재기 규칙의 스펙과 설계 |
-| [app](https://github.com/DeteCam/app) | 수신기 조종 · 다가가 재기 안내 · AR 표시 앱 스펙, 주소 계약 |
+| [app](https://github.com/DeteCam/app) | 수신기 조종 · 다가가 재기 안내 · AR 표시 앱 스펙, API 계약 |
 | [receiver-legacy](https://github.com/DeteCam/receiver-legacy) | 레거시 돌판(알루미늄 판 회전) 설계와 계산. 비교 기준으로 씀 *(읽기 전용)* |
 
 작업 규칙은 [CONTRIBUTING.md](https://github.com/DeteCam/.github/blob/main/CONTRIBUTING.md)와 [AGENTS.md](https://github.com/DeteCam/docs/blob/main/AGENTS.md)를 따릅니다.

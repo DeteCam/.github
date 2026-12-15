@@ -5,4 +5,4 @@ DeteCam(WiFi 송출형 초소형 카메라 탐지 및 위치 추정 시스템) �
 - 조직 대문: [profile/README.md](profile/README.md)
 - 기여 · 커밋 규칙: [CONTRIBUTING.md](CONTRIBUTING.md)
 - 작업 기준서(먼저 읽기): [DeteCam/docs/AGENTS.md](https://github.com/DeteCam/docs/blob/main/AGENTS.md)
-- 핵심 원칙: [DeteCam/docs/constitution.md](https://github.com/DeteCam/docs/blob/main/constitution.md)
+- 핵심 원칙: [DeteCam/docs/프로젝트_원칙.md](https://github.com/DeteCam/docs/blob/main/프로젝트_원칙.md)

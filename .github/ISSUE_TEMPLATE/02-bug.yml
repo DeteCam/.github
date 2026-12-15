@@ -22,7 +22,7 @@ body:
     id: env
     attributes:
       label: 환경
-      placeholder: "커밋 abc1234, 라즈베리파이 3B+ / 노트북 Ubuntu / 폰 기종"
+      placeholder: "커밋 abc1234, 라즈베리파이 CM4 / 노트북 Ubuntu / 폰 기종"
   - type: textarea
     id: log
     attributes:

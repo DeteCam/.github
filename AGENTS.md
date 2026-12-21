@@ -1,6 +1,6 @@
 # AGENTS.md (.github)
 
-**작업 전에 [DeteCam/docs의 AGENTS.md](https://github.com/DeteCam/docs/blob/main/AGENTS.md)를 먼저 끝까지 읽는다.** 목표, 요구사항, 문서 규칙은 그 파일이 기준이다. 처음 온 AI 에이전트는 [에이전트 길잡이](https://github.com/DeteCam/docs/blob/main/에이전트_길잡이.md)로 시작한다.
+**작업 전에 [DeteCam/docs의 AGENTS.md](https://github.com/DeteCam/docs/blob/main/AGENTS.md)를 먼저 끝까지 읽는다.** 목표, 요구사항, 문서 규칙은 그 파일이 기준이다. 처음 온 AI 에이전트는 [에이전트 길잡이](https://github.com/DeteCam/docs/blob/main/에이전트_길잡이.md)로 시작하고, 설계가 왜 지금 모양이 됐는지는 [지금_설계까지_온_길.md](https://github.com/DeteCam/docs/blob/main/지금_설계까지_온_길.md)에서 본다.
 
 이 저장소는 DeteCam 조직의 공통 파일을 둔다.
 

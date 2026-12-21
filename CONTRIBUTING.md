@@ -81,5 +81,5 @@ DeteCam 조직의 모든 저장소에 적용합니다.
   - 다른 코드가 가져다 쓰는 모듈은 명사로 짓습니다. 예: `receiver_geometry.py`, `estimator_engine.py`, `printed_parts.py`
   - `ana`, `diag`, `cfg`, `eng`, `gen`, `mk`, `q` 같은 줄임말은 쓰지 않습니다. 널리 아는 약어(`csi`, `fdtd`, `nec2`, `stl`, `cad`, `api`, `ar`)는 써도 됩니다.
 - **스펙 폴더**는 spec-kit 꼴대로 `specs/NNN-영어-이름/`(번호와 하이픈)으로 짓습니다.
-- **바꾸지 않는 이름**: `README.md`, `AGENTS.md`, `CONTRIBUTING.md`, `LICENSE`, `.gitignore`, `.gitattributes`, `.github/` 안의 파일(GitHub가 정한 이름), 스펙 폴더 안의 `spec.md` · `plan.md` · `tasks.md`(spec-kit 꼴), 부품 번호로 시작하는 STL(예: `B1_plinth_tray.stl`, 문서 전체가 부품 번호로 부름), Bambu Studio 설정 파일, 저장소 이름.
+- **바꾸지 않는 이름**: `README.md`, `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING.md`, `LICENSE`, `.gitignore`, `.gitattributes`, `.github/` 안의 파일(GitHub가 정한 이름), 스펙 폴더 안의 `spec.md` · `plan.md` · `tasks.md`(spec-kit 꼴), 부품 번호로 시작하는 STL(예: `B1_plinth_tray.stl`, 문서 전체가 부품 번호로 부름), Bambu Studio 설정 파일, 저장소 이름.
 - **이름을 바꾸면** 같은 변경에서 그 이름을 부르는 곳을 모두 고칩니다: 코드의 import, 명령 예, 문서 링크, 다른 저장소에서 거는 링크, `.gitignore`. 특정 커밋을 가리키는 링크(예: `blob/f446f4a/...`)는 그때의 이름이 맞으므로 그대로 둡니다.

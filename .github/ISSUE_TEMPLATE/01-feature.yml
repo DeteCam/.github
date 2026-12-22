@@ -6,24 +6,24 @@ body:
   - type: textarea
     id: why
     attributes:
-      label: 배경과 목적
-      description: 누가, 어떤 상황에서, 왜 필요한가
+      label: 왜 필요한가
+      description: 누가 어떤 상황에서 쓰는지 적습니다.
     validations:
       required: true
   - type: textarea
     id: what
     attributes:
-      label: 원하는 동작
-      description: 끝났을 때 무엇이 되어야 하나. 잴 수 있는 수용 기준으로
+      label: 끝났을 때의 모습
+      description: 잴 수 있는 수용 기준으로 적습니다.
+      placeholder: "폰 AR로 잰 방 크기가 줄자로 잰 값과 25 cm 안에서 맞는다."
     validations:
       required: true
   - type: input
     id: spec
     attributes:
       label: 관련 스펙
-      placeholder: specs/003-exam-room/
+      placeholder: "specs/001-receiver-control (없으면 비워 둡니다)"
   - type: textarea
     id: out
     attributes:
-      label: 범위 밖
-      description: 이번에 하지 않는 것
+      label: 이번에 하지 않는 것

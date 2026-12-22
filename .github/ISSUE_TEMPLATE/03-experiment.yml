@@ -1,4 +1,4 @@
-name: 실험·검증
+name: 실험 · 검증
 description: 시뮬레이션이나 실물 측정으로 확인할 것을 적습니다
 title: "test: "
 labels: ["experiment"]
@@ -7,25 +7,26 @@ body:
     id: question
     attributes:
       label: 확인할 질문
-      description: 이 실험으로 답하려는 것 하나
+      description: 이 실험으로 답하려는 것 하나를 적습니다. U 번호가 있으면 함께 적습니다.
+      placeholder: "AX210이 카메라 신호에서 두 단자의 CSI를 내주는가(첫 관문, U5)"
     validations:
       required: true
   - type: textarea
     id: method
     attributes:
       label: 방법
-      description: 장소, 장비, 조건, 횟수, 쓰는 스크립트
+      description: 장소, 장비, 조건, 횟수, 쓰는 스크립트를 적습니다.
     validations:
       required: true
   - type: textarea
     id: pass
     attributes:
       label: 통과 기준
-      description: 어떤 숫자가 나오면 통과인가, 실패하면 어떻게 할 것인가
+      description: 결과를 보기 전에 적습니다. 어떤 숫자면 통과인지, 실패하면 어떻게 할지 적습니다.
     validations:
       required: true
   - type: textarea
     id: result
     attributes:
       label: 결과
-      description: 끝난 뒤에 적습니다 (숫자, 그림, 결론)
+      description: 끝난 뒤에 숫자, 그림, 결론을 적습니다. 실패한 시도도 적습니다.

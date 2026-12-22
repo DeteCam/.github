@@ -1,0 +1,43 @@
+name: check-docs
+# 문서의 링크 · 그림 · 절 링크가 살아 있는지, 내 컴퓨터 경로나 AI 도구 흔적이 없는지 본다(tools/check_docs.py)
+# 저장소마다 .github/workflows/check-docs.yml이 이 파일을 부른다. 이 저장소에서는 PR과 main push 때 스스로 돈다
+on:
+  workflow_call:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      NAME: ${{ github.event.repository.name }}
+    steps:
+      # 문서만 내려받는다. 그림과 출력 파일은 이름만 있으면 확인할 수 있다
+      - uses: actions/checkout@v4
+        with:
+          path: checkouts/${{ github.event.repository.name }}
+          sparse-checkout: |
+            *.md
+            /tools/
+          sparse-checkout-cone-mode: false
+      - name: 링크가 가리키는 다른 저장소 받기
+        working-directory: checkouts
+        run: |
+          # papers는 비공개라 받지 않는다. 그리로 가는 링크는 건너뛴다
+          for other in docs receiver ai app .github; do
+            if [ ! -e "$other" ]; then
+              git clone -q --depth 1 --filter=blob:none --no-checkout "https://github.com/DeteCam/$other" "$other"
+              git -C "$other" sparse-checkout set --no-cone '*.md' '/tools/'
+              git -C "$other" checkout -q
+            fi
+          done
+      - name: 검사 프로그램 시험
+        if: github.event.repository.name == '.github'
+        run: python3 -I checkouts/.github/tools/test_check_docs.py
+      - name: 문서 검사
+        run: python3 -I checkouts/.github/tools/check_docs.py "checkouts/$NAME"

@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 프로젝트 문서
-    url: https://github.com/DeteCam/docs
-    about: 시스템 명세, 현재 설계, 조사 보고서는 docs 저장소에 있습니다.
+  - name: 무엇을 만드는 프로젝트인가
+    url: https://github.com/DeteCam/docs/blob/main/README.md
+    about: 목표, 설계의 이유, 지금 상태, 저장소마다 담는 것을 한 쪽으로 정리했습니다.
+  - name: 지금 할 일
+    url: https://github.com/DeteCam/docs/blob/main/%ED%95%A0_%EC%9D%BC.md
+    about: 이슈를 열기 전에 이미 적힌 일인지 확인합니다.

@@ -17,7 +17,7 @@
 2. **조직 첫 화면(`profile/README.md`)은 docs README를 따른다.** 상태, 목표, 저장소 목록이 docs README에서 바뀌면 첫 화면도 고친다.
 3. 첫 화면에는 실측하지 않은 값을 성능처럼 적지 않는다. 시뮬레이션 값은 "계산값"이라고 밝히고 조건을 함께 적는다.
 4. 첫 화면의 링크와 그림은 `https://`로 시작하는 전체 주소로 쓴다. 상대 경로는 조직 화면에서 열리지 않는다.
-5. 커밋 제목 검사 틀(`workflow-templates/commit-lint.yml`)을 바꾸면 docs, receiver, ai, app의 `.github/workflows/commit-lint.yml`도 같이 고친다. 허용하는 종류와 글자 수는 [CONTRIBUTING 2절](CONTRIBUTING.md#2-커밋-제목)과 맞춘다. 검사 파일들이 이 절 번호를 가리키므로 번호도 바꾸지 않는다.
+5. 커밋 제목 검사 틀(`workflow-templates/commit-lint.yml`)을 바꾸면 각 저장소의 `.github/workflows/commit-lint.yml`도 같이 고친다. docs, receiver, ai, app, papers와 이 저장소다. 허용하는 종류와 글자 수는 [CONTRIBUTING 2절](CONTRIBUTING.md#2-커밋-제목)과 맞춘다. 검사 파일들이 이 절 번호를 가리키므로 번호도 바꾸지 않는다.
 6. 문서 검사(`check-docs.yml`과 `tools/check_docs.py`)는 다른 저장소가 이 저장소의 main에서 바로 가져다 쓴다. 고치면 모든 저장소의 검사가 바뀌므로 `python3 tools/test_check_docs.py`를 먼저 통과시킨다.
 7. 커밋 범위는 맨 위 폴더 이름(`profile`, `tools`)이다. 맨 위 문서나 양식만 고칠 때는 범위를 뺀다.
 8. 커밋, 이슈, PR에 AI 도구 흔적을 남기지 않는다.

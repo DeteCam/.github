@@ -8,6 +8,7 @@ DeteCam의 모든 저장소가 함께 쓰는 소개 글, 협업 규칙, PR · �
 |---|---|
 | [profile/README.md](profile/README.md) | 조직 첫 화면(github.com/DeteCam)의 소개 |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | 스펙, 커밋, 브랜치, PR, 이슈, 파일 이름 규칙 |
+| [PR_처리_방법.md](PR_처리_방법.md) | 저장소 주인 쪽에서 팀원의 PR을 검사하고 합치거나 닫는 차례 |
 | [PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) | PR을 열 때 채우는 양식 |
 | [CODEOWNERS](.github/CODEOWNERS) | PR이 올라오면 검토를 요청받을 사람. 저장소마다 하나씩 둡니다 |
 | [ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE) | 이슈 양식 네 가지(기능, 버그, 실험 · 검증, 작업) |
